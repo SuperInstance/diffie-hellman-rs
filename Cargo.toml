@@ -1,0 +1,12 @@
+[package]
+name = "diffie-hellman-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Diffie-Hellman key exchange over finite fields with well-known group parameters"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/SuperInstance/diffie-hellman-rs"
+keywords = ["diffie-hellman", "key-exchange", "cryptography", "dh"]
+categories = ["algorithms", "cryptography"]
+readme = "README.md"
+
+[dependencies]
